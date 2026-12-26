@@ -13,7 +13,7 @@
             code{background:#eee;padding:.2rem}</style>
         </head>
         <body>
-            <h1>Voici une modification effectuée dans le fichier index.php</h1>
+            <h1>Une nouvelle modification qui nécessite un reconstruction de l'image Docker</h1>
             <p>Version applicative : <strong><?= htmlspecialchars($version) ?></strong></p>
             <p>Conteneur : <code><?= htmlspecialchars($hostname) ?></code></p>
             <p>Date du serveur : <?= date("Y-m-d H:i:s") ?></p>
